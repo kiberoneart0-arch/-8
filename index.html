@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С 8 Марта, мама! 💐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Весенние цветы (декоративные элементы) -->
+        <div class="flower flower1">🌷</div>
+        <div class="flower flower2">🌼</div>
+        <div class="flower flower3">🌸</div>
+        <div class="flower flower4">🌺</div>
+        
+        <!-- Основной контент -->
+        <div class="card" id="greetingCard">
+            <h1 class="title">С 8 Марта, <span class="mom-name">Мама!</span></h1>
+            
+            <!-- Гифка -->
+            <div class="gif-container">
+                <img src="1.gif" alt="Поздравительная гифка" id="gif" class="gif-image">
+            </div>
+            
+            <!-- Поздравление от Марка -->
+            <div class="message">
+                <p class="from">Дорогая мамочка! 💖</p>
+                <p class="text" id="mainMessage">
+                    От всего сердца поздравляю тебя с Международным женским днём! 
+                    Ты самая лучшая, самая добрая и самая красивая мама на свете. 
+                    Спасибо тебе за тепло, заботу и любовь, которой ты меня окружаешь каждый день.
+                </p>
+                <p class="signature">С любовью, твой Марк ✨</p>
+            </div>
+            
+            <!-- Интерактивные кнопки -->
+            <div class="interactive-section">
+                <button class="btn" id="surpriseBtn">🎁 Нажми для сюрприза</button>
+                <button class="btn" id="flowersBtn">🌸 Добавить цветов</button>
+            </div>
+            
+            <!-- Дополнительный сюрприз (изначально скрыт) -->
+            <div class="surprise hidden" id="surprise">
+                <p>🌷🌼🌸 Ты — мой лучик солнца! 🌸🌼🌷</p>
+                <div class="heart">❤️</div>
+            </div>
+            
+            <!-- Счетчик нажатий (интерактив) -->
+            <div class="counter">
+                <p>Количество улыбок для мамы: <span id="smileCount">0</span></p>
+                <button class="small-btn" id="smileBtn">😊</button>
+            </div>
+        </div>
+        
+        <!-- Весенние птички (декор) -->
+        <div class="bird bird1">🐦</div>
+        <div class="bird bird2">🐤</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
